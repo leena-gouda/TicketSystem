@@ -109,7 +109,6 @@ namespace TicketSystem.Controllers
                 _logger.LogInformation($"the login info: {ticket.Login.RememberMe}");
                 _logger.LogInformation($"the login info: {ticket.Login.isCaller}");
                 _logger.LogInformation($"the login info: {ticket.Login.isWatcher}");
-                _logger.LogInformation($"the login info: {ticket.Login.Password}");
                 _logger.LogInformation($"the login info: {ticket.Login.Role}");
             }
             else
