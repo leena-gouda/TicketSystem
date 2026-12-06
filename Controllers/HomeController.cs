@@ -1254,7 +1254,6 @@ namespace TicketSystem.Controllers
                 SampleAdmins = admins.Take(3).Select(a => a.Login?.Name ?? "No Name")
             };
 
-            _logger.LogInformation(_context.Database.GetConnectionString());
             _logger.LogInformation($"totalincident {data.TotalIncidents}");
             _logger.LogInformation($"totalAdmins {data.TotalWithAdmins}");
             _logger.LogInformation($"DoneCount {data.DoneCount}");
