@@ -21,7 +21,6 @@ namespace TicketSystem.Data
         //    var configSection = configBuilder.GetSection("ConnectionStrings");
         //    var connectionString = configSection["SQLServerConnection"] ?? null;
         //    optionsBuilder.UseSqlServer(connectionString);
-        //    //optionsBuilder.UseSqlServer(@"Server=.;Database=TicketSystem;Trusted_Connection=false;user id=sa;password=Msc@@2025;TrustServerCertificate=True;");
         //}
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
